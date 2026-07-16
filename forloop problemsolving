@@ -1,0 +1,76 @@
+# 1. Print numbers from 1 to 10 excluding 5
+print("1. Numbers from 1 to 10 (excluding 5)")
+for i in range(1, 11):
+    if i == 5:
+        continue
+    print(i)
+
+
+# 2. Function to print strings in uppercase
+print("\n2. Uppercase Strings")
+
+def print_uppercase(strings):
+    for string in strings:
+        print(string.upper())
+
+words = ["python", "java", "html", "css"]
+print_uppercase(words)
+
+
+# 3. Sum of all even numbers in a list
+print("\n3. Sum of Even Numbers")
+numbers = [10, 15, 20, 25, 30]
+even_sum = 0
+
+for num in numbers:
+    if num % 2 == 0:
+        even_sum += num
+
+print("Sum of Even Numbers:", even_sum)
+
+
+# 4. Iterate over a dictionary
+print("\n4. Dictionary Key-Value Pairs")
+student = {
+    "Name": "Abhishek",
+    "Age": 23,
+    "Course": "MSc AI & DS"
+}
+
+for key, value in student.items():
+    print(key, ":", value)
+
+
+# 5. First 10 Fibonacci numbers
+print("\n5. First 10 Fibonacci Numbers")
+a = 0
+b = 1
+
+for i in range(10):
+    print(a, end=" ")
+    a, b = b, a + b
+
+print()
+
+
+# 6. Calculate average exam score
+print("\n6. Average Exam Score")
+scores = [75, 80, 90, 85, 70]
+total = 0
+
+for score in scores:
+    total += score
+
+average = total / len(scores)
+print("Average Score:", average)
+
+
+# 7. Print a 5x5 matrix (1 to 25)
+print("\n7. 5x5 Matrix")
+number = 1
+
+for i in range(5):
+    for j in range(5):
+        print(number, end="\t")
+        number += 1
+    print()
